@@ -22,7 +22,8 @@ This is a curated & opinionated list of resources that I used when learning Arab
 
 ## 📗 Reading
 
-- https://languagedrops.com/language/learn-arabic
+- https://qamous.org
+-  https://languagedrops.com/language/learn-arabic
 - https://www.livelingua.com/course/fsi/modern_written_arabic_course_1
 - https://arabic.desert-sky.net/index.html
 - https://www.madinaharabic.com/arabic-language-course/lessons/
