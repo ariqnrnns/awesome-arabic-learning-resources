@@ -20,6 +20,10 @@ This is a curated & opinionated list of resources that I used when learning Arab
 - https://www.languageguide.org/arabic/vocabulary/
 - Duolingo
 
+## 🇪🇬 Egyptian Arabic
+
+- [3ammiya](https://3ammiya.com/): Egyptian Arabic dictionary and phrase guide with Arabic and Franco (Arabizi) search, English meanings, and examples.
+
 ## 📗 Reading
 
 - https://languagedrops.com/language/learn-arabic
