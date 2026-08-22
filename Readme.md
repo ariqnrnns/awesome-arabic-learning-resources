@@ -45,3 +45,7 @@ This is a curated & opinionated list of resources that I used when learning Arab
 - https://www.youtube.com/@ArabicKhatawaat/videos
 - https://talkinarabic.com/arabic-podcasts/
 - https://www.languagetransfer.org/arabic
+
+## 📖 Dictionaries
+
+- [3ammiya](https://3ammiya.com/en/) - Free Egyptian Arabic dictionary with Arabic and Franco search plus everyday examples.
