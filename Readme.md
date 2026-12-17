@@ -32,6 +32,7 @@ This is a curated & opinionated list of resources that I used when learning Arab
 
 - https://play.google.com/store/apps/details?id=com.jernung.writeit.ara
 - Duolingo
+- https://ktebpro.com - Free Arabic keyboard and writing tools (Franco/Darija converter, tashkeel, fonts, dictionary).
 
 ## 🗣️ Speaking
 
